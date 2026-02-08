@@ -1,0 +1,6 @@
+import requests
+
+def test_ping():
+    r = requests.get("http://nginx/api/ping")
+    assert r.status_code == 200
+    assert r.json() == {"response": "pong"}
